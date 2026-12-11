@@ -1,0 +1,627 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testpoint Information Technologies — Smart Technology. Delivered to Your Door.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d5438331b96fedcd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#090807',
+        'on-surface': '#FFFFFF',
+        'surface-container-low': '#121110',
+        'surface-container': '#1A1816',
+        'surface-container-high': '#24211E',
+        'on-surface-muted': '#94908E',
+        'on-surface-dim': '#6E6A67',
+        'primary': '#D5450F',
+        'on-primary': '#060606',
+        'accent': '#E8531E',
+        'on-accent': '#090807',
+        'headline-warm': '#F69070',
+        'outline': '#2B2825',
+        'outline-subtle': '#1E1C1A',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '2px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'wordmark-display': ['168px', { lineHeight: '0.88', letterSpacing: '-0.045em', fontWeight: '700' }],
+        'wordmark-display-mobile': ['32px', { lineHeight: '0.95', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-xl': ['64px', { lineHeight: '1.06', letterSpacing: '-0.03em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '1.12', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-lg': ['48px', { lineHeight: '1.1', letterSpacing: '-0.025em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.15', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '1.15', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '1.2', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '1.25', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '1.35', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '1.6', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '1.6', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '1.2', letterSpacing: '0.08em', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '1.2', letterSpacing: '0.06em', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '1.4', letterSpacing: '0.04em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .btn-chamfer { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); }
+    .card-notch { clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%); }
+    .hero-scrim { background: linear-gradient(180deg, rgba(9, 8, 7, 0.65) 0%, rgba(9, 8, 7, 0.58) 45%, rgba(9, 8, 7, 0.92) 78%, #090807 100%); }
+    .warm-glow-top { background: radial-gradient(ellipse 65% 45% at 15% 0%, rgba(213, 69, 15, 0.14) 0%, rgba(9, 8, 7, 0) 70%); }
+    .warm-glow-product { background: radial-gradient(circle at 68% 60%, rgba(213, 69, 15, 0.22) 0%, rgba(9, 8, 7, 0) 62%); }
+    .wordmark-outline { -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.38); color: transparent; }
+    .reveal-stagger { opacity: 0; transform: translateY(24px); transition: opacity 550ms cubic-bezier(0.2, 0, 0, 1), transform 550ms cubic-bezier(0.2, 0, 0, 1); }
+    .reveal-stagger.is-visible { opacity: 1; transform: translateY(0); }
+    .clip-reveal { clip-path: inset(14% 0 0 0); opacity: 0.2; transform: scale(1.04); transition: clip-path 650ms cubic-bezier(0.2, 0, 0, 1), opacity 650ms ease-out, transform 650ms cubic-bezier(0.2, 0, 0, 1); }
+    .clip-reveal.is-visible { clip-path: inset(0 0 0 0); opacity: 1; transform: scale(1); }
+    .pinned-img { transition: opacity 360ms ease-out, transform 420ms cubic-bezier(0.2, 0, 0, 1); }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-stagger, .clip-reveal { opacity: 1; transform: none; clip-path: none; transition: none; }
+      .pinned-img { transition: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen w-full overflow-x-hidden bg-surface">
+
+    <!-- 01 — HERO / DIGITAL STOREFRONT ENTRY -->
+    <section id="hero" class="relative min-h-screen flex flex-col justify-between overflow-hidden bg-surface">
+      <div class="absolute inset-0 z-0 overflow-hidden">
+        <img id="hero-parallax-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC2FGLCLwQ-hZA8gPkFJJmu1ZTpTJOE6BfHrw0yREdBr310xTpstDiDrfYOu1hcrr4fDFVmLnuAaSJcHkeVEqtqQXQtYHpy_kO1XxDMvKNTE-u7OFP_HrRHnVCfX8kNCdU4fvNp9b2JJ5KYlH9pnk7PjPvHAYqZ7-7LVQSCLNFHcdDvbFSMTYPA0ivl4WyPPN2kqx9OzOJ40MQ_1oDbGPJpUeo04bF8tjCCpKLLby5wJERfhz5xYR0qOpWo" alt="Monocrystalline solar panels in warm golden-hour sunlight" class="w-full h-full object-cover object-center will-change-transform" data-stitch-original-src="8582e4e52c797608===../../images/hero_solar_sunset.jpg">
+        <div class="hero-scrim absolute inset-0"></div>
+      </div>
+
+      <!-- Shared Navigation Shell -->
+      <header class="relative z-20 w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../testpoint-homepage/TestpointHomepage.html" class="inline-flex items-center gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+          <span class="font-display text-headline-md text-on-surface tracking-tight">testpoint</span>
+          <span class="w-2 h-2 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-gutter-xl font-label text-label-sm uppercase tracking-widest" aria-label="Primary navigation">
+          <a href="../testpoint-homepage/TestpointHomepage.html" class="text-on-surface border-b border-accent pb-1">Home</a>
+          <a href="../shop-catalogue/ShopCatalogue.html" class="text-on-surface hover:text-headline-warm transition-colors duration-state-change">Shop</a>
+          <a href="../installation-consultation/InstallationConsultation.html" class="text-on-surface hover:text-headline-warm transition-colors duration-state-change">Installation</a>
+          <a href="../order-tracking/OrderTracking.html" class="text-on-surface hover:text-headline-warm transition-colors duration-state-change">Track Order</a>
+          <a href="../contact-support/ContactSupport.html" class="text-on-surface hover:text-headline-warm transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="../shopping-cart/ShoppingCart.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-surface-container-low border border-outline text-on-surface hover:border-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">shopping_bag</span>
+            <span class="font-label text-label-sm uppercase tracking-wider">Cart</span>
+            <span id="nav-cart-count" class="font-mono text-mono-sm text-headline-warm tabular-nums">3</span>
+          </a>
+          <!-- COMPONENT: button-icon -->
+          <button id="menu-open-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer" class="inline-flex items-center justify-center w-10 h-10 bg-surface-container-low border border-outline text-on-surface hover:border-accent hover:text-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Asymmetric Hero Copy -->
+      <div class="relative z-10 w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin my-auto pt-gutter-xl pb-gutter-lg">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-end">
+          <div class="md:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-headline-warm uppercase tracking-widest">Owerri Showroom &amp; Online Storefront</span>
+            <h1 class="font-headline text-display-xl-mobile md:text-display-xl text-on-surface text-balance">
+              Smart Technology. Delivered to Your Door.
+            </h1>
+            <p class="font-body text-body-lg text-on-surface max-w-lg text-pretty">
+              Explore reliable solar, security and connectivity products. Find what you need, order from home and get in touch with our team for delivery and installation.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="../shop-catalogue/ShopCatalogue.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-chamfer inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg uppercase tracking-wider hover:bg-accent transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Shop Products</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+              </a>
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#popular-solutions" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm bg-surface-container-low border border-outline text-on-surface px-gutter-lg py-gutter-md font-label text-label-lg uppercase tracking-wider hover:border-accent hover:text-headline-warm transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Our Solutions</span>
+              </a>
+            </div>
+          </div>
+          <div class="md:col-span-5 flex md:justify-end items-end">
+            <p class="font-mono text-mono-sm text-on-surface max-w-xs md:text-right">
+              Direct Equipment Sales · Doorstep Delivery · Professional Installation
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Oversized Brand Wordmark -->
+      <div class="relative z-10 w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin pb-gutter-xl">
+        <div class="font-display text-wordmark-display-mobile md:text-wordmark-display leading-none tracking-tighter select-none" aria-label="Testpoint">
+          <span class="text-on-surface">tes</span><span class="wordmark-outline">t</span><span class="text-on-surface">point</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide-Over Navigation Drawer -->
+    <aside id="nav-drawer" hidden aria-label="Site navigation" class="fixed inset-0 z-50 bg-surface/95 flex flex-col justify-between p-gutter-xl md:p-page-margin">
+      <div class="flex items-center justify-between max-w-[1440px] w-full mx-auto">
+        <span class="font-display text-headline-md text-on-surface">testpoint<span class="text-accent">.</span></span>
+        <button id="menu-close-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-10 h-10 bg-surface-container-low border border-outline text-on-surface hover:border-accent hover:text-accent transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <nav class="max-w-[1440px] w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter-md my-auto">
+        <a href="../testpoint-homepage/TestpointHomepage.html" class="font-headline text-headline-lg text-on-surface hover:text-headline-warm">01. Home</a>
+        <a href="../shop-catalogue/ShopCatalogue.html" class="font-headline text-headline-lg text-on-surface hover:text-headline-warm">02. Shop Catalogue</a>
+        <a href="../product-detail/ProductDetail.html" class="font-headline text-headline-lg text-on-surface hover:text-headline-warm">03. Product Detail</a>
+        <a href="../shopping-cart/ShoppingCart.html" class="font-headline text-headline-lg text-on-surface hover:text-headline-warm">04. Shopping Cart</a>
+        <a href="../checkout/Checkout.html" class="font-headline text-headline-lg text-on-surface hover:text-headline-warm">05. Checkout &amp; Delivery</a>
+        <a href="../order-tracking/OrderTracking.html" class="font-headline text-headline-lg text-on-surface hover:text-headline-warm">06. Order Tracking</a>
+        <a href="../installation-consultation/InstallationConsultation.html" class="font-headline text-headline-lg text-on-surface hover:text-headline-warm">07. Installation &amp; Consultation</a>
+        <a href="../contact-support/ContactSupport.html" class="font-headline text-headline-lg text-accent hover:text-on-surface">08. Contact &amp; Support</a>
+      </nav>
+      <div class="max-w-[1440px] w-full mx-auto border-t border-outline-subtle pt-gutter-lg flex flex-col sm:flex-row justify-between gap-gutter-md font-mono text-mono-sm text-on-surface-muted">
+        <span>Balt-More Plaza, Plot 1045, Aroa N World Bank, Owerri, Imo State</span>
+        <span>08085024620 · 08166771060</span>
+      </div>
+    </aside>
+
+    <!-- 02 — FEATURED PRODUCTS (Editorial Storefront Stage) -->
+    <section id="featured-products" class="relative warm-glow-product py-section-md md:py-section-lg border-t border-outline-subtle bg-surface overflow-hidden">
+      <div class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-2xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent">featured products</span>
+            </div>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface">
+              Ready to Order <span class="text-headline-warm">From Home</span>
+            </h2>
+          </div>
+          <a href="../shop-catalogue/ShopCatalogue.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-accent transition-colors duration-state-change">
+            <span>Browse Full Catalogue</span>
+            <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-lg order-2 lg:order-1">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-accent uppercase">Sample Catalogue Item</span>
+              <h3 class="font-headline text-headline-lg text-on-surface">Hybrid Solar Inverter Unit</h3>
+              <span class="font-mono text-title-lg text-headline-warm tabular-nums">₦485,000 <span class="text-mono-sm text-on-surface-muted">(Sample Price)</span></span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-muted text-pretty">
+              Built for solar backup power management across homes and offices. Order directly for delivery or pair with a site installation request.
+            </p>
+            <div class="flex flex-wrap gap-gutter-md">
+              <a href="../product-detail/ProductDetail.html" class="btn-chamfer inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md font-label text-label-lg uppercase tracking-wider hover:bg-accent transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Product</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="../shopping-cart/ShoppingCart.html" class="inline-flex items-center gap-gutter-xs border border-outline px-gutter-lg py-gutter-md font-label text-label-lg uppercase tracking-wider text-on-surface hover:border-accent transition-colors duration-state-change">
+                <span>Add to Cart</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 relative flex flex-col md:flex-row items-center justify-end order-1 lg:order-2">
+            <div class="w-full md:w-3/4 flex justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIzxV34xhiuNqW15jUhqmPK3eNHtQ1lm-Rw9IqOhFBRL7zBUSqfGFs2s9GkYOfnzDBbddXegohJN-jYcrjrOwS5Dum7jSDHr_00uhusXyQDOjbVAyFkdjLBmUPc4ZgdSjT5Wxf3D8zyrvWcJQhP3LR3NoucDvRua5pD6EQywC6Yr7dThRUbYMVOhxMvOMVshDO7eVKs7-Y0utO2OGBCzTQfyEtXfya_qtuIPElgzyBeIDgN3Uy1q_Qzfs" alt="Matte black hybrid solar inverter unit" class="w-full max-w-md h-80 md:h-[400px] object-contain" data-stitch-original-src="6efeed138644cafe===../../images/product_inverter.jpg">
+            </div>
+            <div class="md:w-2/5 md:-ml-16 z-10 text-left md:text-right mt-gutter-md md:mt-0">
+              <span class="font-display text-display-lg-mobile md:text-display-lg leading-none text-on-surface block">
+                <span class="text-accent block">Hybrid</span>
+                <span class="block">Solar</span>
+                <span class="block">Inverter</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — SHOP BY CATEGORY (Asymmetric Editorial Grid) -->
+    <section id="shop-categories" class="py-section-md md:py-section-lg border-t border-outline-subtle bg-surface">
+      <div class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent">shop by category</span>
+            </div>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface">
+              Nine Equipment Categories
+            </h2>
+          </div>
+          <div class="lg:col-span-6 lg:text-right">
+            <p class="font-body text-body-md text-on-surface-muted max-w-md lg:ml-auto">
+              Select a category to filter hardware in the online store, compare options, or add directly to your cart.
+            </p>
+          </div>
+        </div>
+
+        <!-- Varied-Proportion Category Layout -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+          <a href="../shop-catalogue/ShopCatalogue.html?cat=solar-panels" class="md:col-span-5 bg-surface-container-low border border-outline-subtle p-gutter-xl flex flex-col justify-between gap-gutter-lg hover:border-accent transition-colors duration-state-change">
+            <div class="flex justify-between items-start">
+              <span class="font-mono text-mono-sm text-accent">01</span>
+              <span class="material-symbols-outlined text-title-lg text-on-surface-muted" aria-hidden="true">arrow_outward</span>
+            </div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHu-M7Bk9tYu7lEcCSoSIAfVzE9AOhZOGYS1rxzjcT0IherUOSpfgZgooAzppbLDJS6b2hhHkwRgZ0AdiEiCAsmlLKg8MMlc1JvQJrDOqg7E5rLtyG6oIV9_aQzFaOwtjuRcWS1UtJurLicl4WQXyTlYYx4dGmlDx7KK-lua8PmuXDwoKr-8ZUufaBU2I_U7wNcttKuGIU-F90OFt369p-HFDYUXd7xVlaHHGh5jA9qmzuWYEANMCDuCYI7Q" alt="Solar panels" class="w-full h-44 object-contain" data-stitch-original-src="3cf27239c29d07ce===../../images/product_solar_panel.jpg">
+            <div>
+              <h3 class="font-headline text-headline-md text-on-surface">Solar Panels &amp; Accessories</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Panels, inverters, batteries, and solar protective hardware.</p>
+            </div>
+          </a>
+
+          <a href="../shop-catalogue/ShopCatalogue.html?cat=cctv" class="md:col-span-4 bg-surface-container-low border border-outline-subtle p-gutter-xl flex flex-col justify-between gap-gutter-lg hover:border-accent transition-colors duration-state-change">
+            <div class="flex justify-between items-start">
+              <span class="font-mono text-mono-sm text-accent">02</span>
+              <span class="material-symbols-outlined text-title-lg text-on-surface-muted" aria-hidden="true">arrow_outward</span>
+            </div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDR1BCFdr-LPB0ORlediE-QEA6HzC6glqu_tULqjo5vPimHVnBVuyWLasoFLA71Ao3eNfszb4AnxulfAonthMfMW16ewVPOHg6-T-uBY87O-uNHESlOsHE3Cmhzuy5YuiEyS28pg-b1cuffQ0SirWUmrFk4QNKJF69VE9Y6uJwnegR0OnhPy6EFsC8Mm3Xu5QjP8C0ZcHQgAqCc_u4chl6sdT2-LQJpxs-uUlW1Srz1sP_wSovlZIheGv2D0s8" alt="CCTV cameras" class="w-full h-44 object-contain" data-stitch-original-src="e1df2d7f797e5e97===../../images/product_cctv_camera.jpg">
+            <div>
+              <h3 class="font-headline text-headline-md text-on-surface">CCTV &amp; Video Doorbells</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Surveillance cameras and smart entry hardware.</p>
+            </div>
+          </a>
+
+          <a href="../shop-catalogue/ShopCatalogue.html?cat=starlink" class="md:col-span-3 bg-surface-container border border-outline-subtle p-gutter-xl flex flex-col justify-between gap-gutter-lg hover:border-accent transition-colors duration-state-change">
+            <div class="flex justify-between items-start">
+              <span class="font-mono text-mono-sm text-accent">03</span>
+              <span class="material-symbols-outlined text-title-lg text-on-surface-muted" aria-hidden="true">arrow_outward</span>
+            </div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrCFrl9RY1LrjWY52164apADT_rwJprd-SSPNs8rUBPN_D_7fcJXzSGi2MQfUk54_MW3iTeggUKngK55yXz-eq1it9xCW_8NVth9qLl44f6sbS2jUTAPWKRw3ksqviVsIJNCSMZNnLRnZvGUDgNULUWxi-vsb7hMBNI-Hl2GMxyJKrf_-2L_trlFWPPzgauUJ7UzSi1JqSpw8dweh9bLdjWvIs4ts0zN37p6LL2by0asZHfXMbLk7yU0rTl5Yl" alt="Starlink kits" class="w-full h-44 object-contain" data-stitch-original-src="c04c67e386aef977===../../images/product_starlink_kit.jpg">
+            <div>
+              <h3 class="font-headline text-headline-md text-on-surface">Starlink Kits</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Satellite connectivity kits.</p>
+            </div>
+          </a>
+
+          <a href="../shop-catalogue/ShopCatalogue.html?cat=street-lights" class="md:col-span-4 bg-surface-container-low border border-outline-subtle p-gutter-xl flex items-center justify-between gap-gutter-md hover:border-accent transition-colors duration-state-change">
+            <div>
+              <span class="font-mono text-mono-sm text-accent block mb-1">04</span>
+              <h3 class="font-headline text-title-lg text-on-surface">Solar Street Lights</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Outdoor dusk-to-dawn lighting.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-accent shrink-0" aria-hidden="true">arrow_outward</span>
+          </a>
+
+          <a href="../shop-catalogue/ShopCatalogue.html?cat=electrical-protection" class="md:col-span-4 bg-surface-container-low border border-outline-subtle p-gutter-xl flex items-center justify-between gap-gutter-md hover:border-accent transition-colors duration-state-change">
+            <div>
+              <span class="font-mono text-mono-sm text-accent block mb-1">05</span>
+              <h3 class="font-headline text-title-lg text-on-surface">Electrical Protection</h3>
+              <p class="font-body text-body-md text-on-surface-muted">SPDs, AVS &amp; AC/DC breakers.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-accent shrink-0" aria-hidden="true">arrow_outward</span>
+          </a>
+
+          <a href="../shop-catalogue/ShopCatalogue.html?cat=fire-protection" class="md:col-span-4 bg-surface-container-low border border-outline-subtle p-gutter-xl flex items-center justify-between gap-gutter-md hover:border-accent transition-colors duration-state-change">
+            <div>
+              <span class="font-mono text-mono-sm text-accent block mb-1">06</span>
+              <h3 class="font-headline text-title-lg text-on-surface">Fire Protection</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Fire breakers &amp; fire balls.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-accent shrink-0" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — PINNED STORYTELLING: POPULAR SOLUTIONS & INSTALLATION SERVICES -->
+    <section id="popular-solutions" class="py-section-md md:py-section-lg border-t border-outline-subtle bg-surface-container-low">
+      <div class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-start">
+          <!-- Left Scrolling Storytelling Steps -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-2xl">
+            <div class="flex flex-col gap-gutter-sm reveal-stagger">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+                <span class="font-label text-label-sm text-accent">pinned solutions · scroll story</span>
+              </div>
+              <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Technology Systems <span class="text-headline-warm">Built Together</span>
+              </h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xl">
+              <article data-pin-img="../../images/showcase_installation.jpg" data-pin-alt="Commercial and residential solar rooftop installation" data-pin-caption="01 — Solar Equipment &amp; Street Lights" class="pin-step cursor-pointer border-l-2 border-accent pl-gutter-lg py-gutter-sm transition-colors duration-state-change">
+                <span class="font-mono text-mono-sm text-accent uppercase">01 / Power Generation</span>
+                <h3 class="font-headline text-headline-md text-on-surface mt-1">Solar Equipment &amp; Street Lights</h3>
+                <p class="font-body text-body-md text-on-surface-muted mt-1">Panels, hybrid inverters, batteries, and autonomous solar street lighting for homes and plazas.</p>
+              </article>
+
+              <article data-pin-img="../../images/product_cctv_camera.jpg" data-pin-alt="Weather-sealed bullet CCTV security camera" data-pin-caption="02 — CCTV Cameras &amp; Video Doorbells" class="pin-step cursor-pointer border-l-2 border-outline pl-gutter-lg py-gutter-sm transition-colors duration-state-change">
+                <span class="font-mono text-mono-sm text-on-surface-muted uppercase">02 / Surveillance</span>
+                <h3 class="font-headline text-headline-md text-on-surface mt-1">CCTV &amp; Video Doorbells</h3>
+                <p class="font-body text-body-md text-on-surface-muted mt-1">Perimeter cameras and smart entry doorbells positioned for clear visibility and recording.</p>
+              </article>
+
+              <article data-pin-img="../../images/product_starlink_kit.jpg" data-pin-alt="Starlink satellite internet terminal kit" data-pin-caption="03 — Starlink Kits &amp; Roof Mounting" class="pin-step cursor-pointer border-l-2 border-outline pl-gutter-lg py-gutter-sm transition-colors duration-state-change">
+                <span class="font-mono text-mono-sm text-on-surface-muted uppercase">03 / Connectivity</span>
+                <h3 class="font-headline text-headline-md text-on-surface mt-1">Starlink Connectivity Kits</h3>
+                <p class="font-body text-body-md text-on-surface-muted mt-1">High-speed satellite internet hardware with clean roof or mast mounting and cable routing.</p>
+              </article>
+
+              <article data-pin-img="../../images/showcase_protection_panel.jpg" data-pin-alt="Electrical protection panel with SPDs and AC/DC breakers" data-pin-caption="04 — SPDs, AVS, Breakers &amp; Fire Balls" class="pin-step cursor-pointer border-l-2 border-outline pl-gutter-lg py-gutter-sm transition-colors duration-state-change">
+                <span class="font-mono text-mono-sm text-on-surface-muted uppercase">04 / Safety Hardware</span>
+                <h3 class="font-headline text-headline-md text-on-surface mt-1">Electrical &amp; Fire Protection</h3>
+                <p class="font-body text-body-md text-on-surface-muted mt-1">Surge protection devices, automatic voltage switches, AC/DC breakers, fire breakers, and fire balls.</p>
+              </article>
+            </div>
+
+            <div class="pt-gutter-sm">
+              <a href="../installation-consultation/InstallationConsultation.html" class="btn-chamfer inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg uppercase tracking-wider hover:bg-accent transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Request a Consultation</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Pinned Visual Stage -->
+          <div class="lg:col-span-7 lg:sticky lg:top-24">
+            <div class="bg-surface border border-outline p-gutter-md flex flex-col gap-gutter-md">
+              <div class="overflow-hidden bg-surface-container-low">
+                <img id="pinned-stage-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCFFfv5YR8dtlnuiL2xbSJ81wLU_s2JM_rCWgBYQqd2t5QbMzGhYGFJS73hz4SwQMfNmKsrALFHqI5ZVg6-Layleqrq5rlGAZWJ8SEo_hqYopp4f22U_Z-IxZZsIslyndKcIqK0r_74eVwzwJqm3wKQpFKNU2oHwiNNUINO-hrf7OGIkNnAjeDwdf8VgwGlkL5XTPpWpF7e3E69i3iJ2fcsNoRmIZxvBQ1HUp-GZOOFdHBNtt8g7CYAb1l_hkO-Mw" alt="Commercial and residential solar rooftop installation" class="pinned-img clip-reveal w-full h-80 md:h-[480px] object-cover" data-stitch-original-src="5035bef9ce48bf3d===../../images/showcase_installation.jpg">
+              </div>
+              <div class="flex items-center justify-between px-gutter-xs">
+                <span id="pinned-stage-caption" class="font-mono text-mono-sm text-headline-warm">01 — Solar Equipment &amp; Street Lights</span>
+                <a href="../shop-catalogue/ShopCatalogue.html" class="font-label text-label-sm uppercase tracking-wider text-on-surface hover:text-accent">Shop Category ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — WHY SHOP WITH TESTPOINT & HOW ORDERING WORKS -->
+    <section id="why-shop" class="py-section-md md:py-section-lg border-t border-outline-subtle bg-surface">
+      <div class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl">
+          <!-- Why Shop With Testpoint -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg reveal-stagger">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+              <span class="font-label text-label-sm text-accent">why shop with testpoint</span>
+            </div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Direct Hardware Sales &amp; <span class="text-headline-warm">Guided Selection</span>
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="bg-surface-container-low border border-outline-subtle p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-lg text-on-surface">Multi-Category Access</span>
+                <p class="font-body text-body-md text-on-surface-muted">Solar, CCTV, Starlink, electrical &amp; fire safety in one place.</p>
+              </div>
+              <div class="bg-surface-container-low border border-outline-subtle p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-lg text-on-surface">Selection Assistance</span>
+                <p class="font-body text-body-md text-on-surface-muted">Direct guidance before you buy so components match your site.</p>
+              </div>
+              <div class="bg-surface-container-low border border-outline-subtle p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-lg text-on-surface">Online Ordering</span>
+                <p class="font-body text-body-md text-on-surface-muted">Browse, add to cart, and arrange delivery from home.</p>
+              </div>
+              <div class="bg-surface-container-low border border-outline-subtle p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-lg text-on-surface">Installation Support</span>
+                <p class="font-body text-body-md text-on-surface-muted">Optional on-site installation for any equipment you order.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- How Ordering Works -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg reveal-stagger">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+              <span class="font-label text-label-sm text-accent">how ordering works</span>
+            </div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              From Browse to <span class="text-headline-warm">Delivery</span>
+            </h2>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="card-notch bg-surface-container-low border border-outline-subtle p-gutter-lg flex items-start gap-gutter-md">
+                <span class="font-mono text-title-lg text-accent">01</span>
+                <div>
+                  <h3 class="font-title text-title-lg text-on-surface">Browse &amp; Select Hardware</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">Compare categories in the Shop or inspect specifications on the Product Detail page.</p>
+                </div>
+              </div>
+              <div class="bg-surface-container-low border border-outline-subtle p-gutter-lg flex items-start gap-gutter-md">
+                <span class="font-mono text-title-lg text-accent">02</span>
+                <div>
+                  <h3 class="font-title text-title-lg text-on-surface">Checkout &amp; Choose Delivery or Install</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">Enter your delivery address and optionally request installation during checkout.</p>
+                </div>
+              </div>
+              <div class="bg-surface-container-low border border-outline-subtle p-gutter-lg flex items-start gap-gutter-md">
+                <span class="font-mono text-title-lg text-accent">03</span>
+                <div>
+                  <h3 class="font-title text-title-lg text-on-surface">Confirm &amp; Track Your Order</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">Receive your order reference and follow dispatch status through our tracking view.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 — CUSTOMER ENQUIRY SECTION -->
+    <section id="enquiry" class="py-section-md border-t border-outline-subtle bg-surface-container-low">
+      <div class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-xl">
+          <span class="font-label text-label-sm text-accent">• customer enquiry</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Questions About Pricing, Availability, or Installation?
+          </h2>
+          <p class="font-body text-body-md text-on-surface-muted">
+            Call <span class="font-mono text-on-surface">08085024620</span> or <span class="font-mono text-on-surface">08166771060</span>, or visit Balt-More Plaza, Plot 1045, Aroa N World Bank, Owerri.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-gutter-md">
+          <a href="../contact-support/ContactSupport.html" class="btn-chamfer inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg uppercase tracking-wider hover:bg-accent transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact &amp; Support</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shared Footer -->
+    <footer class="bg-surface border-t border-outline-subtle py-gutter-2xl">
+      <div class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="inline-flex items-center gap-gutter-xs">
+              <span class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight">testpoint</span>
+              <span class="w-2 h-2 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-muted">Testpoint Information Technologies — Delivering Smart Technology Solutions.</p>
+          </div>
+          <nav class="flex flex-wrap gap-gutter-lg font-label text-label-sm uppercase tracking-wider text-on-surface-muted" aria-label="Footer navigation">
+            <a href="../testpoint-homepage/TestpointHomepage.html" class="hover:text-on-surface">Home</a>
+            <a href="../shop-catalogue/ShopCatalogue.html" class="hover:text-on-surface">Shop</a>
+            <a href="../shopping-cart/ShoppingCart.html" class="hover:text-on-surface">Cart</a>
+            <a href="../installation-consultation/InstallationConsultation.html" class="hover:text-on-surface">Installation</a>
+            <a href="../order-tracking/OrderTracking.html" class="hover:text-on-surface">Track Order</a>
+            <a href="../contact-support/ContactSupport.html" class="hover:text-accent">Contact</a>
+          </nav>
+        </div>
+        <div class="border-t border-outline-subtle pt-gutter-lg flex flex-col md:flex-row justify-between gap-gutter-md font-mono text-mono-sm text-on-surface-muted">
+          <span>Balt-More Plaza, Plot 1045, Aroa N World Bank, Federal Secretariat Road, Owerri, Imo State</span>
+          <span>08085024620 · 08166771060</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('menu-open-btn');
+      const closeBtn = document.getElementById('menu-close-btn');
+      const drawer = document.getElementById('nav-drawer');
+      if (openBtn && drawer) openBtn.addEventListener('click', function () { drawer.hidden = false; openBtn.setAttribute('aria-expanded', 'true'); });
+      if (closeBtn && drawer) closeBtn.addEventListener('click', function () { drawer.hidden = true; if (openBtn) openBtn.setAttribute('aria-expanded', 'false'); });
+
+      try {
+        const saved = JSON.parse(localStorage.getItem('testpoint_cart') || '[]');
+        const badge = document.getElementById('nav-cart-count');
+        if (badge && Array.isArray(saved) && saved.length > 0) {
+          badge.textContent = saved.reduce(function (sum, item) { return sum + (item.qty || 1); }, 0);
+        }
+      } catch (e) {}
+
+      // Hero Scroll Parallax (respects reduced motion)
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const heroImg = document.getElementById('hero-parallax-img');
+      if (!prefersReduced && heroImg) {
+        let ticking = false;
+        window.addEventListener('scroll', function () {
+          if (!ticking) {
+            window.requestAnimationFrame(function () {
+              const y = Math.min(window.scrollY * 0.22, 160);
+              heroImg.style.transform = 'translate3d(0, ' + y + 'px, 0) scale(1.06)';
+              ticking = false;
+            });
+            ticking = true;
+          }
+        }, { passive: true });
+      }
+
+      // IntersectionObserver for Staggered & Clip-Path Reveals + Pinned Storytelling
+      const pinSteps = document.querySelectorAll('.pin-step');
+      const pinImg = document.getElementById('pinned-stage-img');
+      const pinCap = document.getElementById('pinned-stage-caption');
+
+      function activatePinStep(step) {
+        pinSteps.forEach(function (s) {
+          s.classList.remove('border-accent');
+          s.classList.add('border-outline');
+        });
+        step.classList.remove('border-outline');
+        step.classList.add('border-accent');
+        if (pinImg) {
+          pinImg.style.opacity = '0.35';
+          setTimeout(function () {
+            pinImg.src = step.getAttribute('data-pin-img');
+            pinImg.alt = step.getAttribute('data-pin-alt');
+            pinImg.style.opacity = '1';
+          }, 140);
+        }
+        if (pinCap) pinCap.innerHTML = step.getAttribute('data-pin-caption');
+      }
+
+      pinSteps.forEach(function (step) {
+        step.addEventListener('click', function () { activatePinStep(step); });
+      });
+
+      if ('IntersectionObserver' in window) {
+        const revealObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) entry.target.classList.add('is-visible');
+          });
+        }, { threshold: 0.14 });
+        document.querySelectorAll('.reveal-stagger, .clip-reveal').forEach(function (el) { revealObs.observe(el); });
+
+        const pinObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) activatePinStep(entry.target);
+          });
+        }, { rootMargin: '-35% 0px -45% 0px', threshold: 0.1 });
+        pinSteps.forEach(function (step) { pinObs.observe(step); });
+      } else {
+        document.querySelectorAll('.reveal-stagger, .clip-reveal').forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Testpoint Information Technologies",
+  "description": "Smart technology storefront for solar power, CCTV surveillance, Starlink kits, and electrical & fire protection hardware with delivery and installation in Owerri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

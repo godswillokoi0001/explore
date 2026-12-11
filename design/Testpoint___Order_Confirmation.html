@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmation — Testpoint Information Technologies</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d5438331b96fedcd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#090807',
+        'on-surface': '#FFFFFF',
+        'surface-container-low': '#121110',
+        'surface-container': '#1A1816',
+        'surface-container-high': '#24211E',
+        'on-surface-muted': '#94908E',
+        'on-surface-dim': '#6E6A67',
+        'primary': '#D5450F',
+        'on-primary': '#060606',
+        'accent': '#E8531E',
+        'on-accent': '#090807',
+        'headline-warm': '#F69070',
+        'outline': '#2B2825',
+        'outline-subtle': '#1E1C1A',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '2px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'wordmark-display': ['168px', { lineHeight: '0.88', letterSpacing: '-0.045em', fontWeight: '700' }],
+        'wordmark-display-mobile': ['32px', { lineHeight: '0.95', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-xl': ['64px', { lineHeight: '1.06', letterSpacing: '-0.03em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '1.12', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-lg': ['48px', { lineHeight: '1.1', letterSpacing: '-0.025em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '1.15', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '1.15', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '1.2', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '1.25', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '1.35', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '1.6', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '1.6', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '1.2', letterSpacing: '0.08em', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '1.2', letterSpacing: '0.06em', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '1.4', letterSpacing: '0.04em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .btn-chamfer { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen w-full overflow-x-hidden bg-surface flex flex-col justify-between">
+    <!-- Shared Navigation Shell -->
+    <header class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between gap-gutter-md border-b border-outline-subtle">
+      <a href="../testpoint-homepage/TestpointHomepage.html" class="inline-flex items-center gap-gutter-xs">
+        <span class="font-display text-headline-md text-on-surface tracking-tight">testpoint</span>
+        <span class="w-2 h-2 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-gutter-xl font-label text-label-sm uppercase tracking-widest" aria-label="Primary navigation">
+        <a href="../testpoint-homepage/TestpointHomepage.html" class="text-on-surface-muted hover:text-on-surface">Home</a>
+        <a href="../shop-catalogue/ShopCatalogue.html" class="text-on-surface-muted hover:text-on-surface">Shop</a>
+        <a href="../installation-consultation/InstallationConsultation.html" class="text-on-surface-muted hover:text-on-surface">Installation</a>
+        <a href="../order-tracking/OrderTracking.html" class="text-on-surface-muted hover:text-on-surface">Track Order</a>
+        <a href="../contact-support/ContactSupport.html" class="text-on-surface-muted hover:text-on-surface">Contact</a>
+      </nav>
+      <a href="../shop-catalogue/ShopCatalogue.html" class="font-label text-label-sm uppercase tracking-wider text-accent hover:text-on-surface">Continue Shopping</a>
+    </header>
+
+    <main class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin py-section-md flex flex-col gap-gutter-2xl">
+      <div class="flex flex-col gap-gutter-sm max-w-2xl">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-sm text-accent uppercase tracking-wider">Order Received (Sample Confirmation)</span>
+        </div>
+        <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface">
+          Thank You. Your Order Reference is <span class="text-headline-warm font-mono">TP-2026-0418</span>
+        </h1>
+        <p class="font-body text-body-md text-on-surface-muted">
+          Our Owerri dispatch team will reach out to confirm hardware availability, delivery timing, and installation scheduling if requested.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <section class="lg:col-span-7 bg-surface-container-low border border-outline-subtle p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-md text-on-surface">Products Ordered (Sample)</h2>
+          <div class="flex flex-col divide-y divide-outline-subtle border-y border-outline-subtle">
+            <div class="py-gutter-md flex justify-between font-body text-body-md">
+              <span>1 × Hybrid Solar Inverter Unit</span>
+              <span class="font-mono tabular-nums">₦485,000</span>
+            </div>
+            <div class="py-gutter-md flex justify-between font-body text-body-md">
+              <span>1 × Monocrystalline Solar Panel</span>
+              <span class="font-mono tabular-nums">₦165,000</span>
+            </div>
+            <div class="py-gutter-md flex justify-between font-body text-body-md">
+              <span>1 × Bullet CCTV Camera</span>
+              <span class="font-mono tabular-nums">₦78,000</span>
+            </div>
+          </div>
+          <div class="flex justify-between items-baseline">
+            <span class="font-title text-title-lg">Sample Order Subtotal</span>
+            <span class="font-mono text-headline-md text-headline-warm tabular-nums">₦728,000</span>
+          </div>
+        </section>
+
+        <aside class="lg:col-span-5 bg-surface-container-low border border-outline-subtle p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex justify-between items-center border-b border-outline-subtle pb-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-on-surface-muted">Order Status</span>
+              <span class="font-mono text-mono-sm text-accent uppercase">Order Received</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-on-surface-muted block mb-1">Sample Delivery Address</span>
+              <p class="font-body text-body-md text-on-surface">Plot 1045, Aroa N World Bank, Owerri, Imo State</p>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-on-surface-muted block mb-1">Testpoint Contact</span>
+              <p class="font-mono text-mono-sm text-on-surface">08085024620 · 08166771060</p>
+            </div>
+          </div>
+
+          <a href="../order-tracking/OrderTracking.html" class="btn-chamfer w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg uppercase tracking-wider hover:bg-accent transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Track Order Status</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+          </a>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="bg-surface border-t border-outline-subtle py-gutter-2xl">
+      <div class="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin flex flex-col md:flex-row justify-between gap-gutter-md font-mono text-mono-sm text-on-surface-muted">
+        <span>Balt-More Plaza, Plot 1045, Aroa N World Bank, Owerri, Imo State</span>
+        <span>08085024620 · 08166771060</span>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>
