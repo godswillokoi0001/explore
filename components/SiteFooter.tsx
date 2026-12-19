@@ -14,7 +14,8 @@ export function SiteFooter({ expanded = false }: { expanded?: boolean }) {
                 <span className="w-2 h-2 rounded-full bg-accent inline-block" aria-hidden="true" />
               </div>
               <p className="font-body text-body-md text-on-surface-muted">
-                Testpoint Information Technologies — Delivering Smart Technology Solutions.
+                Testpoint Information Technologies — Equipment you can buy. Convenience you can
+                count on.
               </p>
             </div>
             <nav

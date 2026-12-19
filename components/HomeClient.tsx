@@ -335,18 +335,28 @@ export function HomeClient() {
                 immediate
                 delay={0.08}
                 stagger={0.045}
-                className="font-headline text-display-xl-mobile md:text-display-xl text-on-surface text-balance"
-                segments={[{ text: 'Smart Technology. Delivered to Your Door.' }]}
+                className="font-headline text-display-xl-mobile md:text-display-xl uppercase text-on-surface text-balance"
+                segments={[{ text: 'WHY LET DARKNESS DECIDE WHEN YOUR DAY ENDS?' }]}
               />
+
+              <motion.p
+                initial={prefersReduced ? false : { opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.52, delay: 0.18, ease: MOTION_EASE.cinematic }}
+                className="font-headline text-title-lg md:text-headline-md text-accent uppercase tracking-wide text-balance"
+              >
+                KEEP LIFE MOVING WITH POWER, PROTECTION AND CONNECTION YOU CAN COUNT ON.
+              </motion.p>
 
               <motion.p
                 initial={prefersReduced ? false : { opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.56, delay: 0.24, ease: MOTION_EASE.cinematic }}
-                className="font-body text-body-lg text-on-surface max-w-lg text-pretty"
+                className="font-body text-body-lg text-on-surface max-w-xl text-pretty"
               >
-                Explore reliable solar, security and connectivity products. Find what you need,
-                order from home and get in touch with our team for delivery and installation.
+                Discover quality solar, security and connectivity equipment, all in one place.
+                Browse what you need, order from the comfort of home, and let our team take care
+                of delivery and professional installation.
               </motion.p>
 
               <motion.div
@@ -427,12 +437,15 @@ export function HomeClient() {
               </div>
               <SplitTextReveal
                 as="h2"
-                className="font-headline text-display-lg-mobile md:text-display-lg text-on-surface"
+                className="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance"
                 segments={[
-                  { text: 'Ready to Order' },
-                  { text: 'From Home', className: 'text-headline-warm' },
+                  { text: 'YOUR NEXT POWER' },
+                  { text: 'SOLUTION STARTS HERE', className: 'text-headline-warm' },
                 ]}
               />
+              <p className="font-headline text-title-lg md:text-headline-md text-accent uppercase tracking-wide max-w-2xl text-balance">
+                THE SUN&apos;S ALREADY DOING ITS PART. ISN&apos;T IT TIME YOU DID YOURS?
+              </p>
             </div>
             <Link
               href="/shop"
@@ -460,10 +473,16 @@ export function HomeClient() {
                   <span className="text-mono-sm text-on-surface-muted">(Sample Price)</span>
                 </span>
               </div>
-              <p className="font-body text-body-md text-on-surface-muted text-pretty">
-                Built for solar backup power management across homes and offices. Order directly
-                for delivery or pair with a site installation request.
-              </p>
+              <div className="flex flex-col gap-gutter-sm">
+                <p className="font-body text-body-lg text-on-surface text-pretty">
+                  Make the most of the daylight, even after the sun goes down.
+                </p>
+                <p className="font-body text-body-md text-on-surface-muted text-pretty">
+                  A little more control over your power can change how you experience everyday
+                  life. Explore our hybrid solar inverter solutions and find a smarter way to
+                  keep your home or business powered.
+                </p>
+              </div>
               <div className="flex flex-wrap gap-gutter-md">
                 <Magnetic strength={6}>
                   <Link
@@ -538,14 +557,24 @@ export function HomeClient() {
               <SplitTextReveal
                 as="h2"
                 className="font-headline text-display-lg-mobile md:text-display-lg text-on-surface"
-                segments={[{ text: 'Nine Equipment Categories' }]}
+                segments={[
+                  { text: 'SO MANY WAYS TO MAKE LIFE EASIER.' },
+                  { text: 'WHY SETTLE FOR JUST ONE?', className: 'text-headline-warm' },
+                ]}
               />
             </div>
             <RevealBlock delay={0.1} className="lg:col-span-6 lg:text-right">
-              <p className="font-body text-body-md text-on-surface-muted max-w-md lg:ml-auto">
-                Select a category to filter hardware in the online store, compare options, or add
-                directly to your cart.
-              </p>
+              <div className="flex flex-col gap-gutter-sm max-w-md lg:ml-auto">
+                <p className="font-body text-body-md text-on-surface-muted text-pretty">
+                  From keeping the lights on to keeping an eye on what matters. Your home needs
+                  power. Your property deserves protection. And your world shouldn&apos;t have to
+                  wait for a reliable connection.
+                </p>
+                <p className="font-body text-body-md text-on-surface-muted text-pretty">
+                  Explore our range of technology and equipment, and find the solutions that fit
+                  the way you live and work.
+                </p>
+              </div>
             </RevealBlock>
           </div>
 
@@ -573,11 +602,12 @@ export function HomeClient() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-headline text-headline-md text-on-surface group-hover:text-headline-warm transition-colors duration-150">
-                    Solar Panels &amp; Accessories
+                  <h3 className="font-headline text-title-lg xl:text-headline-md text-on-surface group-hover:text-headline-warm transition-colors duration-150">
+                    SOLAR EQUIPMENTS &amp; STREET LIGHTS
                   </h3>
                   <p className="font-body text-body-md text-on-surface-muted">
-                    Panels, inverters, batteries, and solar protective hardware.
+                    Let the sun do more for your space and surroundings. Explore solar panels,
+                    inverters, batteries and accessories to support your energy needs.
                   </p>
                 </div>
               </Link>
@@ -606,11 +636,12 @@ export function HomeClient() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-headline text-headline-md text-on-surface group-hover:text-headline-warm transition-colors duration-150">
-                    CCTV &amp; Video Doorbells
+                  <h3 className="font-headline text-title-lg xl:text-headline-md text-on-surface group-hover:text-headline-warm transition-colors duration-150">
+                    CCTV &amp; VIDEO DOORBELLS
                   </h3>
                   <p className="font-body text-body-md text-on-surface-muted">
-                    Surveillance cameras and smart entry hardware.
+                    Keep a closer eye on what matters with perimeter cameras and smart entry
+                    doorbells.
                   </p>
                 </div>
               </Link>
@@ -639,11 +670,12 @@ export function HomeClient() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-headline text-headline-md text-on-surface group-hover:text-headline-warm transition-colors duration-150">
-                    Starlink Kits
+                  <h3 className="font-headline text-title-lg xl:text-headline-md text-on-surface group-hover:text-headline-warm transition-colors duration-150">
+                    STARLINK CONNECTIVITY KITS
                   </h3>
                   <p className="font-body text-body-md text-on-surface-muted">
-                    Satellite connectivity kits.
+                    The world doesn&apos;t stop moving, keep up with high-speed satellite
+                    internet hardware.
                   </p>
                 </div>
               </Link>
@@ -657,7 +689,7 @@ export function HomeClient() {
                 <div>
                   <span className="font-mono text-mono-sm text-accent block mb-1">04</span>
                   <h3 className="font-headline text-title-lg text-on-surface group-hover:text-headline-warm transition-colors">
-                    Solar Street Lights
+                    SOLAR STREET LIGHTS
                   </h3>
                   <p className="font-body text-body-md text-on-surface-muted">
                     Outdoor dusk-to-dawn lighting.
@@ -678,10 +710,12 @@ export function HomeClient() {
                 <div>
                   <span className="font-mono text-mono-sm text-accent block mb-1">05</span>
                   <h3 className="font-headline text-title-lg text-on-surface group-hover:text-headline-warm transition-colors">
-                    Electrical Protection
+                    FIRE &amp; ELECTRICAL PROTECTION
                   </h3>
                   <p className="font-body text-body-md text-on-surface-muted">
-                    SPDs, AVS &amp; AC/DC breakers.
+                    Protect your electrical systems with Surge Protection Devices, Automatic
+                    Voltage Switches, AC/DC breakers, fire breakers and fire balls designed to
+                    support safer and more reliable power management.
                   </p>
                 </div>
                 <ArrowUpRight
@@ -699,7 +733,7 @@ export function HomeClient() {
                 <div>
                   <span className="font-mono text-mono-sm text-accent block mb-1">06</span>
                   <h3 className="font-headline text-title-lg text-on-surface group-hover:text-headline-warm transition-colors">
-                    Fire Protection
+                    FIRE PROTECTION
                   </h3>
                   <p className="font-body text-body-md text-on-surface-muted">
                     Fire breakers &amp; fire balls.
@@ -727,18 +761,24 @@ export function HomeClient() {
               <div className="flex items-center gap-gutter-sm">
                 <span className="w-1.5 h-1.5 rounded-full bg-accent inline-block" aria-hidden="true" />
                 <span className="font-label text-label-sm text-accent">
-                  catalogue reel · scroll showcase
+                  hardware &amp; product collection
                 </span>
               </div>
               <SplitTextReveal
                 as="h2"
                 immediate
-                className="font-headline text-headline-lg-mobile md:text-display-lg text-on-surface"
+                className="font-headline text-headline-lg-mobile md:text-display-lg text-on-surface text-balance"
                 segments={[
-                  { text: 'Hardware Ready' },
-                  { text: 'for Dispatch', className: 'text-headline-warm' },
+                  { text: 'GOOD THINGS COME TO' },
+                  { text: 'THOSE WHO CLICK.', className: 'text-headline-warm' },
                 ]}
               />
+              <p className="font-body text-body-md text-on-surface-muted max-w-2xl text-pretty">
+                Your next everyday essential might be just around the corner. A better-powered
+                home, a safer space or a stronger connection could start with one good choice.
+                Take your time, compare your options and find what works for you. Your next
+                purchase could be closer than you think.
+              </p>
             </div>
 
             <div className="flex items-center gap-gutter-lg">
@@ -750,7 +790,7 @@ export function HomeClient() {
                 href="/shop"
                 className="group inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-wider text-on-surface hover:text-accent transition-colors whitespace-nowrap"
               >
-                <span>Open Full Store</span>
+                <span>Explore All Products</span>
                 <ArrowUpRight
                   className="w-4 h-4 text-accent transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   aria-hidden="true"
@@ -894,16 +934,16 @@ export function HomeClient() {
                 <div className="flex items-center gap-gutter-sm">
                   <span className="w-1.5 h-1.5 rounded-full bg-accent inline-block" aria-hidden="true" />
                   <span className="font-label text-label-sm text-accent">
-                    pinned solutions · scroll story
+                    technology solutions
                   </span>
                 </div>
                 <SplitTextReveal
                   as="h2"
                   immediate
-                  className="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance"
+                  className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance"
                   segments={[
-                    { text: 'Technology Systems' },
-                    { text: 'Built Together', className: 'text-headline-warm' },
+                    { text: 'LIFE HAS ENOUGH SURPRISES.' },
+                    { text: "YOUR POWER SHOULDN'T BE ONE OF THEM.", className: 'text-headline-warm' },
                   ]}
                 />
               </div>
@@ -971,7 +1011,21 @@ export function HomeClient() {
             </div>
 
             {/* Right Pinned Visual Stage with Clip-Masked Image Transitions */}
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-7 flex flex-col gap-gutter-md">
+              <RevealBlock className="flex flex-col gap-gutter-sm">
+                <p className="font-body text-body-lg text-on-surface text-pretty">
+                  Imagine a home that stays powered, a property you can keep an eye on and a
+                  connection that doesn&apos;t leave you hanging.
+                </p>
+                <p className="font-headline text-title-lg text-headline-warm">
+                  Sounds like a better way to live, doesn&apos;t it?
+                </p>
+                <p className="font-body text-body-md text-on-surface-muted text-pretty">
+                  Discover practical technology solutions across energy, security and
+                  connectivity, bringing more convenience, confidence and control into your
+                  everyday life.
+                </p>
+              </RevealBlock>
               <div className="bg-surface border border-outline p-gutter-md flex flex-col gap-gutter-md">
                 <div className="relative overflow-hidden bg-surface-container-low h-80 md:h-[480px]">
                   <AnimatePresence mode="wait" initial={false}>
@@ -1065,27 +1119,38 @@ export function HomeClient() {
                 as="h2"
                 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface"
                 segments={[
-                  { text: 'Direct Hardware Sales &' },
-                  { text: 'Guided Selection', className: 'text-headline-warm' },
+                  { text: 'YOU HAVE BETTER THINGS TO DO' },
+                  { text: 'THAN CHASE AFTER TECHNOLOGY.', className: 'text-headline-warm' },
                 ]}
               />
+              <div className="flex flex-col gap-gutter-sm">
+                <p className="font-body text-body-md text-on-surface-muted text-pretty">
+                  Finding the right equipment shouldn&apos;t cause unnecessary stress. You have a
+                  home to run, a business to grow and a life to enjoy.
+                </p>
+                <p className="font-body text-body-md text-on-surface-muted text-pretty">
+                  That&apos;s why we&apos;ve made it easier to discover the products you need, get
+                  helpful guidance and arrange delivery and professional installation without
+                  unnecessary running around.
+                </p>
+              </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                 {[
                   {
-                    title: 'Multi-Category Access',
-                    body: 'Solar, CCTV, Starlink, electrical & fire safety in one place.',
+                    title: 'EVERYTHING IN ONE PLACE',
+                    body: 'Solar, security and connectivity essentials, brought together for easier shopping.',
                   },
                   {
-                    title: 'Selection Assistance',
-                    body: 'Direct guidance before you buy so components match your site.',
+                    title: 'A LITTLE HELP GOES A LONG WAY',
+                    body: 'Not sure what you need? Our team is happy to help you explore your options.',
                   },
                   {
-                    title: 'Online Ordering',
-                    body: 'Browse, add to cart, and arrange delivery from home.',
+                    title: 'YOUR BED IS THE PERFECT SHOPPING SPOT',
+                    body: 'Browse, compare and place your order without having to leave home.',
                   },
                   {
-                    title: 'Installation Support',
-                    body: 'Optional on-site installation for any equipment you order.',
+                    title: "WE DON'T STOP AT THE CHECKOUT",
+                    body: "From delivery arrangements to professional installation, we're here to help beyond your purchase.",
                   },
                 ].map((card, i) => (
                   <RevealBlock
@@ -1111,29 +1176,33 @@ export function HomeClient() {
                 as="h2"
                 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface"
                 segments={[
-                  { text: 'From Browse to' },
-                  { text: 'Delivery', className: 'text-headline-warm' },
+                  { text: 'THREE LITTLE STEPS.' },
+                  { text: 'ONE BIG WEIGHT OFF YOUR SHOULDERS.', className: 'text-headline-warm' },
                 ]}
               />
+              <p className="font-body text-body-md text-on-surface-muted text-pretty">
+                No complicated process. No unnecessary back and forth. Just a straightforward way
+                to find what you need and get it delivered.
+              </p>
               <div className="flex flex-col gap-gutter-md">
                 {[
                   {
                     step: '01',
                     notch: true,
-                    title: 'Browse & Select Hardware',
-                    body: 'Compare categories in the Shop or inspect specifications on the Product Detail page.',
+                    title: 'FIND YOUR FIT',
+                    body: 'Browse our catalogue, explore the categories and find the equipment that works for your space.',
                   },
                   {
                     step: '02',
                     notch: false,
-                    title: 'Checkout & Choose Delivery or Install',
-                    body: 'Enter your delivery address and optionally request installation during checkout.',
+                    title: 'PLACE YOUR ORDER',
+                    body: 'Add your selections to the cart, proceed to checkout and arrange your preferred delivery or installation options with our team.',
                   },
                   {
                     step: '03',
                     notch: false,
-                    title: 'Confirm & Track Your Order',
-                    body: 'Receive your order reference and follow dispatch status through our tracking view.',
+                    title: "SIT BACK. WE'LL TAKE IT FROM HERE.",
+                    body: 'Receive your order confirmation and follow up with our team as your equipment makes its way to you.',
                   },
                 ].map((item, i) => (
                   <RevealBlock
@@ -1165,10 +1234,21 @@ export function HomeClient() {
       >
         <div className="w-full max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
           <RevealBlock className="flex flex-col gap-gutter-sm max-w-xl">
-            <span className="font-label text-label-sm text-accent">• customer enquiry</span>
+            <span className="font-label text-label-sm text-accent">• customer support</span>
             <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
-              Questions About Pricing, Availability, or Installation?
+              GOT A QUESTION OR TWO? THAT&apos;S WHAT WE&apos;RE HERE FOR.
             </h2>
+            <p className="font-body text-body-md text-on-surface-muted">
+              You don&apos;t have to know everything about technology. That&apos;s our job.
+            </p>
+            <p className="font-body text-body-md text-on-surface-muted">
+              Choosing the right equipment can come with a few questions. Which product suits
+              your needs? What&apos;s available? How does delivery or installation work?
+            </p>
+            <p className="font-body text-body-md text-on-surface-muted">
+              Whatever is on your mind, you don&apos;t have to figure it all out alone. Reach out
+              to our team, and let&apos;s find the answers together.
+            </p>
             <p className="font-body text-body-md text-on-surface-muted">
               Call <span className="font-mono text-on-surface">08085024620</span> or{' '}
               <span className="font-mono text-on-surface">08166771060</span>, or visit Balt-More
@@ -1181,7 +1261,7 @@ export function HomeClient() {
                 href="/contact"
                 className="btn-chamfer cta-sheen group inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg uppercase tracking-wider hover:bg-accent transition-colors duration-150 whitespace-nowrap shrink-0"
               >
-                <span>Contact &amp; Support</span>
+                <span>Contact Our Team</span>
                 <ArrowUpRight
                   className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   aria-hidden="true"

@@ -32,19 +32,22 @@ const redHatMono = Red_Hat_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Testpoint Information Technologies — Smart Technology. Delivered to Your Door.',
+  title:
+    'Testpoint Information Technologies — Power, Protection & Connection You Can Count On',
   description:
-    'Explore reliable solar, security and connectivity products. Find what you need, order from home and get in touch with our team for delivery and installation.',
+    'Discover quality solar, security and connectivity equipment, all in one place. Browse solar panels, inverters, batteries, CCTV cameras, video doorbells, Starlink kits, solar street lights and electrical protection online, and let our team take care of delivery and professional installation.',
   openGraph: {
-    title: 'Testpoint Information Technologies — Smart Technology. Delivered to Your Door.',
+    title:
+      'Testpoint Information Technologies — Power, Protection & Connection You Can Count On',
     description:
-      'Explore reliable solar, security and connectivity products. Order from home and schedule delivery or installation in Owerri.',
+      'Explore solar, CCTV, Starlink and electrical protection equipment in one place. Order from the comfort of home and let our team handle delivery and professional installation in Owerri.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Testpoint Information Technologies',
-    description: 'Reliable solar, CCTV surveillance, Starlink, and electrical protection hardware.',
+    description:
+      'Quality solar, CCTV, Starlink and electrical protection equipment in one place. Order from home, with delivery and professional installation.',
   },
 };
 

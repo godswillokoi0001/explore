@@ -315,18 +315,18 @@ export const PINNED_SOLUTIONS: PinnedSolutionStep[] = [
   {
     index: '01',
     kicker: '01 / Power Generation',
-    title: 'Solar Equipment & Street Lights',
+    title: 'SOLAR PANELS & ACCESSORIES',
     description:
       'Panels, hybrid inverters, batteries, and autonomous solar street lighting for homes and plazas.',
     image: IMAGES.showcaseInstallation,
     imageAlt: 'Commercial and residential solar rooftop installation',
-    caption: '01 — Solar Equipment & Street Lights',
+    caption: '01 — SOLAR PANELS & ACCESSORIES',
     categoryId: 'solar-panels',
   },
   {
     index: '02',
     kicker: '02 / Surveillance',
-    title: 'CCTV & Video Doorbells',
+    title: 'CCTV & VIDEO DOORBELLS',
     description:
       'Perimeter cameras and smart entry doorbells positioned for clear visibility and recording.',
     image: IMAGES.productCctvCamera,
@@ -337,7 +337,7 @@ export const PINNED_SOLUTIONS: PinnedSolutionStep[] = [
   {
     index: '03',
     kicker: '03 / Connectivity',
-    title: 'Starlink Connectivity Kits',
+    title: 'STARLINK CONNECTIVITY KITS',
     description:
       'High-speed satellite internet hardware with clean roof or mast mounting and cable routing.',
     image: IMAGES.productStarlinkKit,
@@ -348,7 +348,7 @@ export const PINNED_SOLUTIONS: PinnedSolutionStep[] = [
   {
     index: '04',
     kicker: '04 / Safety Hardware',
-    title: 'Electrical & Fire Protection',
+    title: 'ELECTRICAL & FIRE PROTECTION',
     description:
       'Surge protection devices, automatic voltage switches, AC/DC breakers, fire breakers, and fire balls.',
     image: IMAGES.showcaseProtectionPanel,
